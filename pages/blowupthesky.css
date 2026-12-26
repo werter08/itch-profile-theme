@@ -90,7 +90,9 @@
   -webkit-mask: linear-gradient(90deg, var(--custom-soft)), linear-gradient(var(--custom-soft)); -webkit-mask-composite: source-in;
   mask: linear-gradient(90deg, var(--custom-soft)), linear-gradient(var(--custom-soft)); mask-composite: intersect;
 }
-#wrapper .game_frame iframe { border-radius: 12px; }
+#wrapper .game_frame.game_loaded:not(:fullscreen) { position: relative; background: none !important; border-radius: 16px; }
+#wrapper .game_frame.game_loaded:not(:fullscreen) iframe { border-radius: 16px; }
+#wrapper .game_frame.game_loaded:not(:fullscreen)::after { content: ""; position: absolute; inset: -1px; border-radius: 16px; box-shadow: inset 0 0 12px 3px #1c171a; pointer-events: none; }
 
 #wrapper :focus-visible { outline: 3px solid #fff6e2; outline-offset: 3px; }
 @media (prefers-reduced-motion: reduce) {
