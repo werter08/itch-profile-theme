@@ -84,6 +84,13 @@
 
 /* ---- picture behind the Run button fills the frame at any size ---- */
 #wrapper .game_frame.game_pending, #wrapper .game_frame .iframe_placeholder { background-size: cover !important; background-position: center !important; }
+/* before the game starts, its edges and corners melt into the panel; the running game only gets soft corners */
+#wrapper .game_frame.game_pending {
+  --custom-soft: transparent, rgba(0, 0, 0, .35) 18px, rgba(0, 0, 0, .8) 42px, #000 72px, #000 calc(100% - 72px), rgba(0, 0, 0, .8) calc(100% - 42px), rgba(0, 0, 0, .35) calc(100% - 18px), transparent;
+  -webkit-mask: linear-gradient(90deg, var(--custom-soft)), linear-gradient(var(--custom-soft)); -webkit-mask-composite: source-in;
+  mask: linear-gradient(90deg, var(--custom-soft)), linear-gradient(var(--custom-soft)); mask-composite: intersect;
+}
+#wrapper .game_frame iframe { border-radius: 12px; }
 
 #wrapper :focus-visible { outline: 3px solid #fff6e2; outline-offset: 3px; }
 @media (prefers-reduced-motion: reduce) {
