@@ -36,7 +36,7 @@
 
 /* ---- Run game: the plate that sets the sky on fire ---- */
 #wrapper .button.load_iframe_btn {
-  position: relative; isolation: isolate; width: 250px; height: 72px; padding: 0; background: none;
+  display: inline-flex; align-items: center; justify-content: center; position: relative; isolation: isolate; width: 250px; height: 72px; padding: 0; background: none;
   font-size: 30px; line-height: 70px; text-align: center; color: #131114; animation: sky-breathe 2.4s ease-in-out infinite;
 }
 #wrapper .button.load_iframe_btn::before, #wrapper .button.load_iframe_btn::after { content: ""; position: absolute; z-index: -1; pointer-events: none; }
