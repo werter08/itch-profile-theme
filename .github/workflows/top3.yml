@@ -1,7 +1,6 @@
 name: Blow Up the Sky top 3
 on:
-  schedule:
-    - cron: "3-59/10 * * * *" # every 10 minutes: GitHub skips some runs
+  # No schedule: our own server updates the page. This button only refreshes the spare copy on GitHub Pages.
   workflow_dispatch:
 permissions:
   pages: write
